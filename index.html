@@ -1,0 +1,2067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shine Pro Mobile Auto Detailing | Professional Car Detailing Near You</title>
+  <meta name="description" content="Shine Pro is your local mobile auto detailing expert. We come to you — ceramic coating, interior detailing, exterior detailing & more. Book online today!">
+  <meta name="keywords" content="mobile auto detailing, car detailing near me, ceramic coating, interior detailing, exterior detailing, mobile detailing">
+  <meta property="og:title" content="Shine Pro Mobile Auto Detailing">
+  <meta property="og:description" content="Premium mobile detailing that comes to your home or office. Ceramic coating, interior & exterior packages. Book online or call now.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://yourdomain.github.io/">
+
+  <!-- Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoBodyShop",
+    "name": "Shine Pro Mobile Auto Detailing",
+    "description": "Premium mobile auto detailing service including ceramic coating, interior detailing, exterior detailing, and paint correction.",
+    "url": "https://yourdomain.github.io/",
+    "telephone": "+1-555-SHINE-PRO",
+    "email": "info@shinepro.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Main Street",
+      "addressLocality": "Your City",
+      "addressRegion": "ST",
+      "postalCode": "00000",
+      "addressCountry": "US"
+    },
+    "geo": {"@type": "GeoCoordinates","latitude": "40.7128","longitude": "-74.0060"},
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens": "07:00","closes": "19:00"},
+      {"@type": "OpeningHoursSpecification","dayOfWeek": ["Saturday","Sunday"],"opens": "08:00","closes": "17:00"}
+    ],
+    "aggregateRating": {"@type": "AggregateRating","ratingValue": "4.9","reviewCount": "312"},
+    "priceRange": "$$",
+    "areaServed": "Your Metro Area",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Auto Detailing Services",
+      "itemListElement": [
+        {"@type": "Offer","name": "Exterior Detailing","price": "149"},
+        {"@type": "Offer","name": "Interior Detailing","price": "129"},
+        {"@type": "Offer","name": "Full Detail","price": "249"},
+        {"@type": "Offer","name": "Ceramic Coating","price": "599"}
+      ]
+    }
+  }
+  </script>
+
+  <style>
+/* ============================================================
+   SHINE PRO DETAILING — GLOBAL STYLES
+   Aesthetic: Dark Luxury Automotive
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
+
+/* ---- CSS Variables ---- */
+:root {
+  --black:    #080808;
+  --dark:     #111111;
+  --card:     #181818;
+  --border:   #2a2a2a;
+  --gold:     #C8A84B;
+  --gold-lt:  #E2C47A;
+  --blue:     #1A8CFF;
+  --white:    #F5F5F5;
+  --muted:    #888888;
+  --red:      #E84040;
+
+  --font-head: 'Barlow Condensed', sans-serif;
+  --font-body: 'Lato', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --max-w: 1200px;
+  --radius: 4px;
+  --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* ---- Reset ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+/* ---- Utility ---- */
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+.section-pad { padding: 96px 0; }
+.section-pad-sm { padding: 64px 0; }
+.text-center { text-align: center; }
+.text-gold { color: var(--gold); }
+.text-muted { color: var(--muted); }
+.sr-only { position: absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+
+/* ---- Eyebrow Label ---- */
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+/* ---- Section Headings ---- */
+.section-title {
+  font-family: var(--font-head);
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 900;
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+.section-title span { color: var(--gold); }
+.section-sub {
+  font-size: 17px;
+  color: var(--muted);
+  max-width: 560px;
+  margin: 16px auto 0;
+  line-height: 1.7;
+}
+
+/* ---- Divider ---- */
+.gold-line {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  margin: 20px 0;
+}
+.gold-line.center { margin: 20px auto; }
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-head);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 14px 32px;
+  border-radius: var(--radius);
+  transition: var(--transition);
+  white-space: nowrap;
+}
+.btn-gold {
+  background: var(--gold);
+  color: var(--black);
+}
+.btn-gold:hover {
+  background: var(--gold-lt);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(200,168,75,0.35);
+}
+.btn-outline {
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  background: transparent;
+}
+.btn-outline:hover {
+  background: var(--gold);
+  color: var(--black);
+  transform: translateY(-2px);
+}
+.btn-blue {
+  background: var(--blue);
+  color: var(--white);
+}
+.btn-blue:hover {
+  background: #3BA0FF;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(26,140,255,0.3);
+}
+.btn-call {
+  background: var(--red);
+  color: var(--white);
+}
+.btn-call:hover {
+  background: #FF5555;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(232,64,64,0.35);
+}
+
+/* ============================================================
+   TOPBAR
+   ============================================================ */
+.topbar {
+  background: var(--gold);
+  color: var(--black);
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+  padding: 8px 24px;
+}
+.topbar a { color: var(--black); }
+.topbar a:hover { text-decoration: underline; }
+
+/* ============================================================
+   NAVIGATION
+   ============================================================ */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(8,8,8,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+}
+.nav.scrolled {
+  box-shadow: 0 4px 40px rgba(0,0,0,0.6);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.nav-logo-mark {
+  width: 38px;
+  height: 38px;
+  background: var(--gold);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: 18px;
+  color: var(--black);
+  letter-spacing: -1px;
+}
+.nav-logo-text {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+.nav-logo-text span {
+  display: block;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  color: var(--muted);
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.nav-links a {
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  transition: color var(--transition);
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--gold);
+  transition: width var(--transition);
+}
+.nav-links a:hover, .nav-links a.active { color: var(--white); }
+.nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+.nav-cta { display: flex; align-items: center; gap: 12px; }
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  width: 28px;
+  cursor: pointer;
+}
+.nav-hamburger span {
+  display: block;
+  height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--black);
+  z-index: 999;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  padding: 40px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: var(--font-head);
+  font-size: 36px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--white);
+  transition: color var(--transition);
+}
+.mobile-menu a:hover { color: var(--gold); }
+.mobile-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  font-size: 32px;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+/* ============================================================
+   HERO (HOME)
+   ============================================================ */
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--black);
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse 80% 60% at 70% 50%, rgba(200,168,75,0.07) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 50% at 20% 80%, rgba(26,140,255,0.05) 0%, transparent 60%),
+    linear-gradient(135deg, #000000 0%, #0d0d0d 100%);
+}
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(200,168,75,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,168,75,0.04) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+}
+.hero-left {}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(200,168,75,0.1);
+  border: 1px solid rgba(200,168,75,0.3);
+  border-radius: 100px;
+  padding: 6px 16px;
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+.hero-badge span { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(.8)} }
+
+.hero-title {
+  font-family: var(--font-head);
+  font-size: clamp(52px, 7vw, 88px);
+  font-weight: 900;
+  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  margin-bottom: 24px;
+}
+.hero-title .line-gold { color: var(--gold); display: block; }
+.hero-title .line-outline {
+  -webkit-text-stroke: 2px rgba(255,255,255,0.3);
+  color: transparent;
+  display: block;
+}
+.hero-desc {
+  font-size: 17px;
+  color: var(--muted);
+  max-width: 440px;
+  line-height: 1.75;
+  margin-bottom: 36px;
+}
+.hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
+.hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+.hero-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.hero-trust-item svg { color: var(--gold); flex-shrink: 0; }
+
+.hero-right {
+  position: relative;
+}
+.hero-card-stack {
+  position: relative;
+  height: 480px;
+}
+.hero-main-card {
+  position: absolute;
+  inset: 0;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.hero-car-img {
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 120px;
+  opacity: 0.15;
+}
+.hero-main-card-content {
+  position: relative;
+  z-index: 2;
+  padding: 28px;
+  width: 100%;
+  background: linear-gradient(transparent, rgba(0,0,0,0.9));
+}
+.hero-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.stars { color: var(--gold); font-size: 14px; }
+.rating-text { font-size: 13px; color: var(--muted); }
+.hero-card-title {
+  font-family: var(--font-head);
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hero-float-card {
+  position: absolute;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+  backdrop-filter: blur(12px);
+}
+.hero-float-1 {
+  top: -20px;
+  right: -20px;
+  min-width: 180px;
+  border-color: rgba(200,168,75,0.3);
+  animation: floatY 4s ease-in-out infinite;
+}
+.hero-float-2 {
+  bottom: 80px;
+  left: -30px;
+  min-width: 160px;
+  animation: floatY 4s ease-in-out infinite 2s;
+}
+@keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+
+.float-label { font-size: 11px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+.float-value { font-family: var(--font-head); font-size: 22px; font-weight: 800; color: var(--gold); }
+.float-sub { font-size: 12px; color: var(--muted); }
+
+/* ============================================================
+   TICKER
+   ============================================================ */
+.ticker {
+  background: var(--gold);
+  color: var(--black);
+  padding: 12px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.ticker-track {
+  display: inline-flex;
+  gap: 0;
+  animation: ticker 30s linear infinite;
+}
+.ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 0 32px;
+}
+.ticker-dot { width: 6px; height: 6px; background: rgba(0,0,0,0.3); border-radius: 50%; }
+@keyframes ticker { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* ============================================================
+   STATS BAR
+   ============================================================ */
+.stats-bar {
+  background: var(--dark);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.stat-item {
+  padding: 36px 24px;
+  text-align: center;
+  border-right: 1px solid var(--border);
+  transition: background var(--transition);
+}
+.stat-item:last-child { border-right: none; }
+.stat-item:hover { background: rgba(200,168,75,0.04); }
+.stat-num {
+  font-family: var(--font-head);
+  font-size: 48px;
+  font-weight: 900;
+  color: var(--gold);
+  line-height: 1;
+  letter-spacing: -1px;
+}
+.stat-label {
+  font-size: 13px;
+  color: var(--muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 6px;
+}
+
+/* ============================================================
+   SERVICES GRID
+   ============================================================ */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  background: var(--border);
+}
+.service-card {
+  background: var(--dark);
+  padding: 40px 32px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.service-card::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform var(--transition);
+  transform-origin: left;
+}
+.service-card:hover::before { transform: scaleX(1); }
+.service-card:hover { background: var(--card); }
+.service-icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.service-card-title {
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+.service-card-desc { font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 20px; }
+.service-price {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--gold);
+}
+.service-price-label { font-size: 13px; color: var(--muted); }
+.service-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 20px;
+  transition: gap var(--transition);
+}
+.service-link:hover { gap: 12px; }
+
+/* ============================================================
+   PROCESS SECTION
+   ============================================================ */
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  position: relative;
+}
+.process-steps::before {
+  content: '';
+  position: absolute;
+  top: 36px;
+  left: 12%;
+  right: 12%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), var(--gold), transparent);
+  opacity: 0.3;
+}
+.process-step {
+  text-align: center;
+  padding: 0 24px;
+  position: relative;
+}
+.process-num {
+  width: 72px;
+  height: 72px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--gold);
+  margin: 0 auto 24px;
+  background: var(--black);
+  position: relative;
+  z-index: 1;
+  transition: var(--transition);
+}
+.process-step:hover .process-num {
+  background: var(--gold);
+  color: var(--black);
+  transform: scale(1.1);
+}
+.process-title {
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+.process-desc { font-size: 14px; color: var(--muted); line-height: 1.65; }
+
+/* ============================================================
+   TESTIMONIALS
+   ============================================================ */
+.testimonials-track-wrapper { overflow: hidden; }
+.testimonials-track {
+  display: flex;
+  gap: 24px;
+  transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+}
+.testimonial-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 32px;
+  flex: 0 0 calc(33.333% - 16px);
+  position: relative;
+}
+.testimonial-card::before {
+  content: '"';
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  font-family: var(--font-serif);
+  font-size: 80px;
+  color: var(--gold);
+  opacity: 0.15;
+  line-height: 1;
+}
+.testimonial-stars { color: var(--gold); font-size: 15px; margin-bottom: 16px; }
+.testimonial-text { font-size: 15px; color: #ccc; line-height: 1.75; margin-bottom: 24px; font-style: italic; }
+.testimonial-author { display: flex; align-items: center; gap: 12px; }
+.author-avatar {
+  width: 44px;
+  height: 44px;
+  background: var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: 18px;
+  color: var(--black);
+  flex-shrink: 0;
+}
+.author-name { font-family: var(--font-head); font-weight: 700; font-size: 16px; text-transform: uppercase; }
+.author-detail { font-size: 12px; color: var(--muted); }
+.testimonials-nav { display: flex; gap: 8px; justify-content: center; margin-top: 32px; }
+.testi-btn {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border);
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.testi-btn.active { background: var(--gold); width: 28px; border-radius: 5px; }
+
+/* ============================================================
+   CTA BAND
+   ============================================================ */
+.cta-band {
+  background: var(--gold);
+  color: var(--black);
+  padding: 60px 0;
+  position: relative;
+  overflow: hidden;
+}
+.cta-band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 20px,
+      rgba(0,0,0,0.04) 20px,
+      rgba(0,0,0,0.04) 40px
+    );
+}
+.cta-band .container { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.cta-band-title {
+  font-family: var(--font-head);
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+.cta-band-sub { font-size: 15px; opacity: 0.7; margin-top: 8px; }
+.cta-band-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-dark { background: var(--black); color: var(--white); }
+.btn-dark:hover { background: #1a1a1a; transform: translateY(-2px); }
+
+/* ============================================================
+   SERVICE PAGE HERO
+   ============================================================ */
+.page-hero {
+  background: var(--dark);
+  border-bottom: 1px solid var(--border);
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+.page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(200,168,75,0.06), transparent);
+}
+.page-hero-content { position: relative; z-index: 2; }
+.page-hero-title {
+  font-family: var(--font-head);
+  font-size: clamp(48px, 7vw, 80px);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.95;
+  letter-spacing: -1px;
+}
+.page-hero-title span { color: var(--gold); }
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+.breadcrumb a { color: var(--muted); transition: color var(--transition); }
+.breadcrumb a:hover { color: var(--gold); }
+.breadcrumb-sep { opacity: 0.4; }
+
+/* ============================================================
+   SERVICE DETAIL CARDS
+   ============================================================ */
+.service-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+.service-detail-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: var(--transition);
+}
+.service-detail-card:hover {
+  border-color: rgba(200,168,75,0.4);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.4);
+}
+.sdc-header {
+  background: var(--dark);
+  padding: 28px 32px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sdc-title { font-family: var(--font-head); font-size: 24px; font-weight: 800; text-transform: uppercase; }
+.sdc-badge {
+  background: rgba(200,168,75,0.12);
+  color: var(--gold);
+  border: 1px solid rgba(200,168,75,0.3);
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-family: var(--font-head);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.sdc-body { padding: 28px 32px; }
+.sdc-price-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 20px; }
+.sdc-price { font-family: var(--font-head); font-size: 40px; font-weight: 900; color: var(--gold); }
+.sdc-price-from { font-size: 13px; color: var(--muted); }
+.sdc-features { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+.sdc-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
+.sdc-check { color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+
+/* ============================================================
+   PRICING TABLE
+   ============================================================ */
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.pricing-table th {
+  background: var(--dark);
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  padding: 14px 20px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.pricing-table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  color: #ccc;
+}
+.pricing-table tr:last-child td { border-bottom: none; }
+.pricing-table tr:hover td { background: rgba(200,168,75,0.03); }
+.pricing-table .price-col {
+  color: var(--gold);
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq-list { display: flex; flex-direction: column; gap: 2px; }
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  font-family: var(--font-head);
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: var(--white);
+  text-align: left;
+  cursor: pointer;
+  transition: var(--transition);
+  gap: 16px;
+}
+.faq-question:hover { color: var(--gold); }
+.faq-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: var(--gold);
+  transition: transform var(--transition);
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+}
+.faq-item.open .faq-answer { max-height: 300px; }
+.faq-answer-inner {
+  padding: 0 24px 20px;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.75;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+/* ============================================================
+   BOOKING FORM
+   ============================================================ */
+.booking-section {
+  background: var(--dark);
+}
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+.booking-info-title {
+  font-family: var(--font-head);
+  font-size: 36px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.booking-info-desc { font-size: 15px; color: var(--muted); line-height: 1.7; margin-bottom: 32px; }
+.booking-benefits { display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px; }
+.booking-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.benefit-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(200,168,75,0.1);
+  border: 1px solid rgba(200,168,75,0.2);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 18px;
+}
+.benefit-title { font-family: var(--font-head); font-size: 16px; font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
+.benefit-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+.booking-form-wrap {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 40px;
+}
+.form-title { font-family: var(--font-head); font-size: 26px; font-weight: 900; text-transform: uppercase; margin-bottom: 28px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { margin-bottom: 20px; display: flex; flex-direction: column; }
+.form-group.full { grid-column: 1/-1; }
+.form-label {
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.form-input, .form-select, .form-textarea {
+  background: var(--dark);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 14px;
+  padding: 12px 16px;
+  transition: border-color var(--transition);
+  width: 100%;
+  appearance: none;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+.form-input::placeholder, .form-textarea::placeholder { color: var(--muted); }
+.form-select option { background: var(--dark); }
+.form-textarea { resize: vertical; min-height: 100px; }
+.form-row-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* ============================================================
+   CONTACT PAGE
+   ============================================================ */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 48px;
+  align-items: start;
+}
+.contact-info-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 32px;
+}
+.contact-info-title { font-family: var(--font-head); font-size: 22px; font-weight: 800; text-transform: uppercase; margin-bottom: 24px; }
+.contact-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.contact-detail-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(200,168,75,0.1);
+  border: 1px solid rgba(200,168,75,0.2);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 18px;
+}
+.contact-detail-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+.contact-detail-value { font-family: var(--font-head); font-size: 17px; font-weight: 700; }
+.contact-detail-value a { transition: color var(--transition); }
+.contact-detail-value a:hover { color: var(--gold); }
+
+/* ============================================================
+   ABOUT PAGE
+   ============================================================ */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.about-visual {
+  position: relative;
+  aspect-ratio: 4/5;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about-visual-emoji { font-size: 100px; opacity: 0.2; }
+.about-badge-float {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background: var(--gold);
+  color: var(--black);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-head);
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(200,168,75,0.4);
+}
+.badge-years { font-size: 36px; font-weight: 900; line-height: 1; }
+.badge-label { font-size: 11px; font-weight: 700; letter-spacing: 1px; opacity: 0.8; }
+.about-text-title {
+  font-family: var(--font-head);
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 1.0;
+  margin-bottom: 20px;
+}
+.about-text-title span { color: var(--gold); }
+.about-text-body { font-size: 15px; color: var(--muted); line-height: 1.8; margin-bottom: 16px; }
+.cert-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.cert-tag {
+  background: rgba(200,168,75,0.08);
+  border: 1px solid rgba(200,168,75,0.2);
+  color: var(--gold);
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* ============================================================
+   TEAM / VALUES
+   ============================================================ */
+.values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.value-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 32px;
+  text-align: center;
+  transition: var(--transition);
+}
+.value-card:hover { border-color: rgba(200,168,75,0.3); transform: translateY(-4px); }
+.value-icon { font-size: 40px; margin-bottom: 16px; }
+.value-title { font-family: var(--font-head); font-size: 20px; font-weight: 800; text-transform: uppercase; margin-bottom: 10px; }
+.value-desc { font-size: 14px; color: var(--muted); line-height: 1.65; }
+
+/* ============================================================
+   SERVICE AREAS / LOCAL SEO
+   ============================================================ */
+.areas-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: var(--border); }
+.area-item {
+  background: var(--dark);
+  padding: 20px 24px;
+  font-family: var(--font-head);
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.area-item:hover { background: rgba(200,168,75,0.06); color: var(--gold); }
+.area-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer {
+  background: #050505;
+  border-top: 1px solid var(--border);
+}
+.footer-top {
+  padding: 64px 0;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+}
+.footer-brand-desc { font-size: 14px; color: var(--muted); line-height: 1.75; margin: 16px 0 24px; max-width: 280px; }
+.footer-social { display: flex; gap: 12px; }
+.social-btn {
+  width: 38px;
+  height: 38px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.social-btn:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+.footer-col-title {
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-links a { font-size: 14px; color: var(--muted); transition: color var(--transition); }
+.footer-links a:hover { color: var(--white); }
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footer-copy { font-size: 12px; color: var(--muted); }
+.footer-legal { display: flex; gap: 20px; }
+.footer-legal a { font-size: 12px; color: var(--muted); transition: color var(--transition); }
+.footer-legal a:hover { color: var(--gold); }
+
+/* ============================================================
+   FLOATING CALL BUTTON
+   ============================================================ */
+.float-call {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.float-call-btn {
+  width: 60px;
+  height: 60px;
+  background: var(--red);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  box-shadow: 0 4px 24px rgba(232,64,64,0.5);
+  transition: var(--transition);
+  animation: callPulse 2.5s ease-in-out infinite;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+}
+.float-call-btn:hover { transform: scale(1.1); }
+@keyframes callPulse {
+  0%,100%{box-shadow: 0 4px 24px rgba(232,64,64,0.5)}
+  50%{box-shadow: 0 4px 40px rgba(232,64,64,0.8), 0 0 0 12px rgba(232,64,64,0.1)}
+}
+.float-call-label { font-family: var(--font-head); font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+
+/* ============================================================
+   NOTIFICATION TOAST
+   ============================================================ */
+.toast {
+  position: fixed;
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: var(--card);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  padding: 16px 24px;
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold);
+  opacity: 0;
+  transition: all 0.4s ease;
+  pointer-events: none;
+  z-index: 9999;
+  white-space: nowrap;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1024px) {
+  .hero-content { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .process-steps { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+  .process-steps::before { display: none; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-visual { aspect-ratio: 16/9; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .booking-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .nav-links, .nav-cta { display: none; }
+  .nav-hamburger { display: flex; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .stat-item { border-right: none; border-bottom: 1px solid var(--border); }
+  .services-grid { grid-template-columns: 1fr; }
+  .service-detail-grid { grid-template-columns: 1fr; }
+  .values-grid { grid-template-columns: 1fr; }
+  .areas-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-top { grid-template-columns: 1fr; }
+  .testimonial-card { flex: 0 0 100%; }
+  .form-row-wrap { grid-template-columns: 1fr; }
+  .topbar { font-size: 11px; }
+  .booking-form-wrap { padding: 24px; }
+}
+@media (max-width: 480px) {
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .btn { text-align: center; justify-content: center; }
+  .stats-grid { grid-template-columns: 1fr; }
+  .stat-item { border-right: none; border-bottom: 1px solid var(--border); }
+  .areas-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="topbar">
+  📞 Call or Text: <a href="tel:+15555555555">(555) 555-5555</a> &nbsp;|&nbsp; We Come To YOU — Mobile Detailing Serving the Entire Metro Area
+</div>
+
+<!-- Navigation -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Shine Pro Home">
+      <div class="nav-logo-mark">SP</div>
+      <div class="nav-logo-text">
+        Shine Pro
+        <span>Mobile Auto Detailing</span>
+      </div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+15555555555" class="btn btn-outline" style="padding:10px 20px;font-size:13px;">
+        📞 Call Now
+      </a>
+      <a href="booking.html" class="btn btn-gold" style="padding:10px 20px;font-size:13px;">
+        Book Now
+      </a>
+    </div>
+    <div class="nav-hamburger" role="button" aria-label="Open menu" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+  <span class="mobile-close" role="button" aria-label="Close menu">✕</span>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="booking.html" style="color:var(--gold);">Book Now →</a>
+  <a href="tel:+15555555555" style="font-size:22px;color:var(--red);">📞 (555) 555-5555</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge">
+        <span></span>
+        Mobile Detailing • We Come To You
+      </div>
+      <h1 class="hero-title">
+        Your Car
+        <span class="line-gold">Deserves</span>
+        <span class="line-outline">Perfection</span>
+      </h1>
+      <p class="hero-desc">
+        Premium mobile auto detailing service that comes to your home, office, or anywhere you are. Ceramic coatings, full details, interior restoration & more — no waiting, no drop-off.
+      </p>
+      <div class="hero-actions">
+        <a href="booking.html" class="btn btn-gold" style="font-size:16px;padding:16px 36px;">
+          Book Your Detail ›
+        </a>
+        <a href="tel:+15555555555" class="btn btn-call" style="font-size:16px;padding:16px 36px;">
+          📞 Call Now
+        </a>
+      </div>
+      <div class="hero-trust">
+        <div class="hero-trust-item">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0l2 6h6l-5 3.5 2 6L8 12 3 15.5l2-6L0 6h6z"/></svg>
+          5-Star Rated on Google
+        </div>
+        <div class="hero-trust-item">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm3.5 6.5l-4 4a.75.75 0 01-1.06 0l-2-2a.75.75 0 011.06-1.06l1.47 1.47 3.47-3.47a.75.75 0 011.06 1.06z"/></svg>
+          Fully Insured
+        </div>
+        <div class="hero-trust-item">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 3a2 2 0 012-2h8a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V3zm5 1v5.5l2-2a.75.75 0 111.06 1.06l-3.25 3.25a.75.75 0 01-1.06 0L2.47 8.56a.75.75 0 111.06-1.06l2 2V4a.75.75 0 011.5 0z"/></svg>
+          Easy Online Booking
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card-stack">
+        <div class="hero-main-card">
+          <div class="hero-car-img">🚗</div>
+          <div class="hero-main-card-content">
+            <div class="hero-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-text">4.9 / 5 · 312 Google Reviews</span>
+            </div>
+            <div class="hero-card-title">Trusted By 1,200+ Customers</div>
+          </div>
+        </div>
+        <div class="hero-float-card hero-float-1">
+          <div class="float-label">Starting At</div>
+          <div class="float-value">$129</div>
+          <div class="float-sub">Interior Detail</div>
+        </div>
+        <div class="hero-float-card hero-float-2">
+          <div class="float-label">Response Time</div>
+          <div class="float-value">&lt; 2 hrs</div>
+          <div class="float-sub">Same Day Available</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ticker -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="ticker-dot"></span>Mobile Detailing</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Ceramic Coating</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Interior Detailing</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Paint Correction</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Exterior Detailing</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Window Tinting</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Headlight Restoration</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Odor Elimination</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>We Come To You</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Mobile Detailing</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Ceramic Coating</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Interior Detailing</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Paint Correction</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Exterior Detailing</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Window Tinting</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Headlight Restoration</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Odor Elimination</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>We Come To You</span>
+  </div>
+</div>
+
+<!-- Stats Bar -->
+<section class="stats-bar" aria-label="Statistics">
+  <div class="stats-grid">
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="1200" data-suffix="+">0</div>
+      <div class="stat-label">Cars Detailed</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <div class="stat-num" data-target="312" data-suffix="">0</div>
+      <div class="stat-label">5-Star Reviews</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <div class="stat-num" data-target="8" data-suffix=" Yrs">0</div>
+      <div class="stat-label">In Business</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <div class="stat-num" data-target="100" data-suffix="%">0</div>
+      <div class="stat-label">Satisfaction Rate</div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Overview -->
+<section class="section-pad" id="services" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:56px;">
+      <div class="eyebrow">What We Offer</div>
+      <h2 class="section-title" id="services-heading">Our <span>Services</span></h2>
+      <div class="gold-line center"></div>
+      <p class="section-sub">Professional-grade detailing products and techniques, delivered right to your location. Every package is tailored to your vehicle's needs.</p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <div class="service-card-title">Exterior Detail</div>
+        <p class="service-card-desc">Full exterior wash, clay bar treatment, decontamination, polish, and hand wax. Your paint will look showroom fresh.</p>
+        <div><span class="service-price">$149</span> <span class="service-price-label">/ sedan</span></div>
+        <a href="services.html#exterior" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛋️</div>
+        <div class="service-card-title">Interior Detail</div>
+        <p class="service-card-desc">Deep vacuum, steam clean, leather conditioning, odor treatment, and all surfaces dressed and restored to perfection.</p>
+        <div><span class="service-price">$129</span> <span class="service-price-label">/ sedan</span></div>
+        <a href="services.html#interior" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card" style="position:relative;">
+        <div style="position:absolute;top:16px;right:16px;background:var(--gold);color:var(--black);font-family:var(--font-head);font-size:10px;font-weight:800;letter-spacing:1.5px;padding:4px 10px;text-transform:uppercase;border-radius:2px;">Best Value</div>
+        <div class="service-icon">🚗</div>
+        <div class="service-card-title">Full Detail</div>
+        <p class="service-card-desc">Everything inside and out. The complete treatment — exterior + interior + engine bay — at a bundled price.</p>
+        <div><span class="service-price">$249</span> <span class="service-price-label">/ sedan</span></div>
+        <a href="services.html#full" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔬</div>
+        <div class="service-card-title">Paint Correction</div>
+        <p class="service-card-desc">Machine polishing to eliminate swirl marks, scratches, and oxidation. Restore your paint's original depth and gloss.</p>
+        <div><span class="service-price">$399</span> <span class="service-price-label">starting at</span></div>
+        <a href="services.html#paint" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💎</div>
+        <div class="service-card-title">Ceramic Coating</div>
+        <p class="service-card-desc">Professional-grade nano ceramic protection. Hydrophobic, scratch-resistant, UV protection. Up to 5 years of coverage.</p>
+        <div><span class="service-price">$599</span> <span class="service-price-label">starting at</span></div>
+        <a href="services.html#ceramic" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💡</div>
+        <div class="service-card-title">Headlight Restore</div>
+        <p class="service-card-desc">Sand, polish, and UV-seal foggy or yellowed headlights. Restore clarity and improve nighttime visibility and safety.</p>
+        <div><span class="service-price">$79</span> <span class="service-price-label">/ pair</span></div>
+        <a href="services.html#headlight" class="service-link">Learn More →</a>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top:40px;">
+      <a href="services.html" class="btn btn-outline">View All Services & Pricing →</a>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section class="section-pad" style="background:var(--dark);border-top:1px solid var(--border);border-bottom:1px solid var(--border);" aria-labelledby="process-heading">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:64px;">
+      <div class="eyebrow">Simple Process</div>
+      <h2 class="section-title" id="process-heading">How It <span>Works</span></h2>
+      <div class="gold-line center"></div>
+      <p class="section-sub">Getting your car detailed is as easy as 1-2-3-4. We handle everything — you just sit back and enjoy the results.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="process-num">01</div>
+        <div class="process-title">Book Online</div>
+        <p class="process-desc">Choose your service, pick a date and time, and tell us where to meet you. Takes less than 2 minutes.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-1">
+        <div class="process-num">02</div>
+        <div class="process-title">We Confirm</div>
+        <p class="process-desc">You'll receive an instant confirmation and a reminder the day before. We arrive on time, every time.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="process-num">03</div>
+        <div class="process-title">We Come To You</div>
+        <p class="process-desc">Our fully-equipped mobile unit arrives at your home, office, or wherever is convenient for you.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="process-num">04</div>
+        <div class="process-title">Enjoy Your Car</div>
+        <p class="process-desc">We finish the detail, you do a walkthrough inspection, and you're back on the road looking incredible.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section-pad" aria-labelledby="reviews-heading">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px;">
+      <div class="eyebrow">Customer Reviews</div>
+      <h2 class="section-title" id="reviews-heading">What Our Clients <span>Say</span></h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="testimonials-track-wrapper">
+      <div class="testimonials-track">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Absolutely incredible work. My truck looked better than when I drove it off the lot. The team was on time, professional, and thorough. The ceramic coating is holding up beautifully — 6 months later and water still beads right off."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JM</div>
+            <div>
+              <div class="author-name">James M.</div>
+              <div class="author-detail">Ford F-150 · Full Detail + Ceramic</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"I've been going to traditional detailers for years, but the convenience of mobile service is a game-changer. They showed up at my office, and by the time I was done with my meetings, my BMW was spotless. Worth every penny."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SK</div>
+            <div>
+              <div class="author-name">Sarah K.</div>
+              <div class="author-detail">BMW 5 Series · Interior & Exterior</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"My car had dog hair absolutely everywhere and a mystery smell that I'd been living with for months. Shine Pro completely transformed the interior — it honestly smells brand new. They even got the hair out of the carpet fibers!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">TR</div>
+            <div>
+              <div class="author-name">Tyler R.</div>
+              <div class="author-detail">Honda CRV · Deep Interior Detail</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The paint correction on my black Tesla was mind-blowing. The swirl marks are completely gone. I've gotten so many compliments at the office. These guys really know what they're doing. Already booked my next appointment."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AP</div>
+            <div>
+              <div class="author-name">Alex P.</div>
+              <div class="author-detail">Tesla Model 3 · Paint Correction</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Used them before selling my car and got $1,200 more than similar listings. The detail made it look nearly brand new. The ROI on this service is real — highly recommend to anyone prepping a car for sale."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">LW</div>
+            <div>
+              <div class="author-name">Laura W.</div>
+              <div class="author-detail">Toyota Camry · Full Detail</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-nav" role="tablist" aria-label="Testimonial navigation">
+      <button class="testi-btn active" aria-label="Review 1"></button>
+      <button class="testi-btn" aria-label="Review 2"></button>
+      <button class="testi-btn" aria-label="Review 3"></button>
+    </div>
+  </div>
+</section>
+
+<!-- Service Areas -->
+<section class="section-pad-sm" style="background:var(--dark);border-top:1px solid var(--border);" aria-labelledby="areas-heading">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:40px;">
+      <div class="eyebrow">Coverage Zone</div>
+      <h2 class="section-title" id="areas-heading">Service <span>Areas</span></h2>
+      <div class="gold-line center"></div>
+      <p class="section-sub">We serve the entire metropolitan area. Don't see your city? Give us a call — we travel up to 40 miles.</p>
+    </div>
+    <div class="areas-grid reveal">
+      <div class="area-item"><span class="area-dot"></span>Downtown</div>
+      <div class="area-item"><span class="area-dot"></span>North Side</div>
+      <div class="area-item"><span class="area-dot"></span>South Hills</div>
+      <div class="area-item"><span class="area-dot"></span>East District</div>
+      <div class="area-item"><span class="area-dot"></span>Westfield</div>
+      <div class="area-item"><span class="area-dot"></span>Riverside</div>
+      <div class="area-item"><span class="area-dot"></span>Oakwood</div>
+      <div class="area-item"><span class="area-dot"></span>Maple Grove</div>
+      <div class="area-item"><span class="area-dot"></span>Lakeview</div>
+      <div class="area-item"><span class="area-dot"></span>Cedar Park</div>
+      <div class="area-item"><span class="area-dot"></span>Stonecrest</div>
+      <div class="area-item"><span class="area-dot"></span>Fairview Heights</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Band -->
+<div class="cta-band" role="banner">
+  <div class="container">
+    <div>
+      <div class="cta-band-title">Ready For A Spotless Ride?</div>
+      <div class="cta-band-sub">Book today — same-day appointments available 7 days a week.</div>
+    </div>
+    <div class="cta-band-actions">
+      <a href="booking.html" class="btn btn-dark" style="font-size:15px;">Book Online Now →</a>
+      <a href="tel:+15555555555" class="btn btn-dark" style="font-size:15px;">📞 (555) 555-5555</a>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="section-pad" aria-labelledby="faq-heading">
+  <div class="container" style="max-width:760px;">
+    <div class="text-center reveal" style="margin-bottom:48px;">
+      <div class="eyebrow">Got Questions?</div>
+      <h2 class="section-title" id="faq-heading">Frequently <span>Asked</span></h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item open">
+        <button class="faq-question" aria-expanded="true">
+          Do you bring your own water and power?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Yes! Our mobile unit is fully self-contained. We bring our own water tank (100+ gallons), generator, and all professional-grade equipment and products. You don't need to provide anything — just your vehicle and a parking space.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          How long does a detail take?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Times vary by service: Exterior Detail takes 1.5–2.5 hours, Interior Detail takes 2–3 hours, and a Full Detail typically takes 3–5 hours. Ceramic coating and paint correction take longer (5–8 hours) since we need to work in optimal conditions. We'll give you an accurate estimate when you book.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          What areas do you serve?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">We serve the entire metro area and travel up to 40 miles from our base. A small travel fee may apply for locations beyond 20 miles. Check our Service Areas section or give us a call to confirm coverage in your specific area.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          How do I pay?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">We accept all major credit and debit cards, Apple Pay, Google Pay, Venmo, Zelle, and cash. Payment is collected upon completion of the service after your final walkthrough and approval.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          What if it rains on my appointment day?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">We monitor weather closely and will reach out to reschedule if conditions would affect the quality of your detail. We never want to do subpar work — your satisfaction is our priority. Interior-only services can typically still proceed regardless of weather.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Is your ceramic coating worth it?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Absolutely. A professional ceramic coating provides 2–5 years of protection, makes washing your car 3x faster, protects against UV fading, bird droppings, and minor scratches, and significantly enhances your paint's gloss. Compared to annual waxing costs, ceramic coating pays for itself within 2 years.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="nav-logo" style="margin-bottom:16px;">
+          <div class="nav-logo-mark">SP</div>
+          <div class="nav-logo-text">Shine Pro<span>Mobile Auto Detailing</span></div>
+        </div>
+        <p class="footer-brand-desc">Premium mobile auto detailing serving the entire metro area. We bring the detail shop to your door — professional results without the hassle.</p>
+        <div class="footer-social">
+          <div class="social-btn" title="Facebook">f</div>
+          <div class="social-btn" title="Instagram">📷</div>
+          <div class="social-btn" title="Google">G</div>
+          <div class="social-btn" title="Yelp">Y</div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="services.html#exterior">Exterior Detailing</a></li>
+          <li><a href="services.html#interior">Interior Detailing</a></li>
+          <li><a href="services.html#full">Full Detail Package</a></li>
+          <li><a href="services.html#ceramic">Ceramic Coating</a></li>
+          <li><a href="services.html#paint">Paint Correction</a></li>
+          <li><a href="services.html#headlight">Headlight Restore</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="booking.html">Book Online</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#services">Service Areas</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:+15555555555">📞 (555) 555-5555</a></li>
+          <li><a href="mailto:info@shinepro.com">✉ info@shinepro.com</a></li>
+          <li style="color:var(--muted);font-size:14px;">Mon–Fri: 7am–7pm</li>
+          <li style="color:var(--muted);font-size:14px;">Sat–Sun: 8am–5pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Shine Pro Mobile Auto Detailing. All rights reserved.</div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Call Button -->
+<a href="tel:+15555555555" class="float-call-btn" aria-label="Call us now" title="Call Now">📞</a>
+
+<script>
+/* ============================================================
+   SHINE PRO DETAILING — MAIN JS
+   ============================================================ */
+
+document.addEventListener('DOMContentLoaded', () => {
+
+  /* ---- Mobile Menu ---- */
+  const hamburger = document.querySelector('.nav-hamburger');
+  const mobileMenu = document.querySelector('.mobile-menu');
+  const mobileClose = document.querySelector('.mobile-close');
+  if (hamburger && mobileMenu) {
+    hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+    mobileClose && mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+  }
+
+  /* ---- Sticky Nav ---- */
+  const nav = document.querySelector('.nav');
+  if (nav) {
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+  }
+
+  /* ---- Active Nav Link ---- */
+  const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    const href = a.getAttribute('href');
+    if (href === currentPage || (currentPage === '' && href === 'index.html')) {
+      a.classList.add('active');
+    }
+  });
+
+  /* ---- Scroll Reveal ---- */
+  const reveals = document.querySelectorAll('.reveal');
+  if (reveals.length) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => observer.observe(el));
+  }
+
+  /* ---- Counter Animation ---- */
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const suffix = el.dataset.suffix || '';
+    const duration = 1800;
+    const step = target / (duration / 16);
+    let current = 0;
+    const timer = setInterval(() => {
+      current += step;
+      if (current >= target) {
+        el.textContent = target.toLocaleString() + suffix;
+        clearInterval(timer);
+      } else {
+        el.textContent = Math.floor(current).toLocaleString() + suffix;
+      }
+    }, 16);
+  }
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        animateCounter(e.target);
+        counterObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.stat-num[data-target]').forEach(el => counterObserver.observe(el));
+
+  /* ---- FAQ Accordion ---- */
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+
+  /* ---- Testimonials Slider ---- */
+  const track = document.querySelector('.testimonials-track');
+  const navDots = document.querySelectorAll('.testi-btn');
+  if (track && navDots.length) {
+    let current = 0;
+    const cards = track.querySelectorAll('.testimonial-card');
+    const total = cards.length;
+    const visible = window.innerWidth > 1024 ? 3 : window.innerWidth > 640 ? 2 : 1;
+
+    function goTo(idx) {
+      const max = Math.max(0, total - visible);
+      current = Math.min(idx, max);
+      const cardW = cards[0].offsetWidth + 24;
+      track.style.transform = `translateX(-${current * cardW}px)`;
+      navDots.forEach((d, i) => d.classList.toggle('active', i === current));
+    }
+    navDots.forEach((d, i) => d.addEventListener('click', () => goTo(i)));
+    
+    // Auto-advance
+    let autoSlide = setInterval(() => goTo((current + 1) % Math.max(1, total - visible + 1)), 5000);
+    track.addEventListener('mouseenter', () => clearInterval(autoSlide));
+    track.addEventListener('mouseleave', () => {
+      autoSlide = setInterval(() => goTo((current + 1) % Math.max(1, total - visible + 1)), 5000);
+    });
+  }
+
+  /* ---- Booking Form Submission ---- */
+  const bookingForm = document.getElementById('bookingForm');
+  if (bookingForm) {
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = bookingForm.querySelector('[type="submit"]');
+      const orig = btn.textContent;
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      setTimeout(() => {
+        showToast('✓ Booking Request Sent! We\'ll contact you within 2 hours.');
+        bookingForm.reset();
+        btn.textContent = orig;
+        btn.disabled = false;
+      }, 1500);
+    });
+  }
+
+  /* ---- Contact Form ---- */
+  const contactForm = document.getElementById('contactForm');
+  if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = contactForm.querySelector('[type="submit"]');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      setTimeout(() => {
+        showToast('✓ Message Sent! We\'ll get back to you shortly.');
+        contactForm.reset();
+        btn.textContent = 'Send Message';
+        btn.disabled = false;
+      }, 1200);
+    });
+  }
+
+  /* ---- Toast ---- */
+  function showToast(msg) {
+    let toast = document.querySelector('.toast');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.className = 'toast';
+      document.body.appendChild(toast);
+    }
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 4000);
+  }
+
+  /* ---- Service Package Selector ---- */
+  document.querySelectorAll('.pkg-select-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const pkg = btn.dataset.pkg;
+      const serviceSelect = document.querySelector('#service');
+      if (serviceSelect) {
+        serviceSelect.value = pkg;
+        const bookingSection = document.getElementById('booking');
+        if (bookingSection) bookingSection.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+});
+
+</script>
+</body>
+</html>
